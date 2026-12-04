@@ -1,0 +1,5 @@
+Student Name: Yashwanth KC
+USN: 1DS25CS315
+Branch: CSE
+GPA: 8.80
+Skills: Java, Python, SQL
