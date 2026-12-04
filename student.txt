@@ -2,4 +2,5 @@ Student Name: Yashwanth KC
 USN: 1DS25CS315
 Branch: CSE
 GPA: 8.80
+Eligibility: Eligible for Tier-1 Drives
 Skills: Java, Python, SQL
