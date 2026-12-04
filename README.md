@@ -1,2 +1,2 @@
 # College Placement Management System
-Student, Company, and Placement Modules
+Active Module: Student Registration & Profile Management
