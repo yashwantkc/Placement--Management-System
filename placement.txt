@@ -4,3 +4,4 @@ Drive Registration: Enabled
 CGPA Cutoff Check: Active
 Eligibility Validation Rule Applied
 Application Status Tracking Enabled
+Application Form Defect Fixed
