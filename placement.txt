@@ -1,11 +1,2 @@
 Placement Application Module Initialized
 Application Status: Open
-<<<<<<< HEAD
-=======
-Drive Registration: Enabled
-CGPA Cutoff Check: Active
-Eligibility Validation Rule Applied
-Application Status Tracking Enabled
-Application Form Defect Fixed
->>>>>>> 4e6e7f0 (Correct application form defect)
-Min CGPA: 2.0 (Faulty Rule)
