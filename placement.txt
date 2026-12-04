@@ -1,3 +1,4 @@
 Placement Application Module Initialized
 Application Status: Open
 Drive Registration: Enabled
+CGPA Cutoff Check: Active
